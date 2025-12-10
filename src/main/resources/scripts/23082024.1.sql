@@ -1,0 +1,2 @@
+ALTER TABLE shopee_user
+MODIFY COLUMN phone VARCHAR(10) NOT NULL ;
